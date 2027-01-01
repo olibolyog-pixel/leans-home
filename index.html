@@ -4406,4 +4406,4 @@ three/build/three.module.js:
    * SPDX-License-Identifier: MIT
    *)
 */
-</script><button id="eredm" style="position:fixed;left:12px;top:calc(10px + env(safe-area-inset-top));height:48px;padding:0 14px;font-size:14px;z-index:9">Eredmény másolása</button><script>eredm.onclick=async()=>{const s=JSON.stringify(window.__game.results());try{await navigator.clipboard.writeText(s);eredm.textContent='Kimásolva ✓'}catch{prompt('Másold ki ezt:',s)}setTimeout(()=>{eredm.textContent='Eredmény másolása'},4000)}</script></body></html>
+</script><button id="eredm" style="position:fixed;left:10px;bottom:calc(20px + env(safe-area-inset-bottom));height:44px;padding:0 12px;font-size:14px;z-index:9">Eredmény</button><script>eredm.onclick=async()=>{const s=JSON.stringify(window.__game.results());try{await navigator.clipboard.writeText(s);eredm.textContent='Kimásolva ✓'}catch{prompt('Másold ki ezt:',s)}setTimeout(()=>{eredm.textContent="Eredmény"},4000)}</script></body></html>
